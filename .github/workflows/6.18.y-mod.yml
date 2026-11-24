@@ -41,7 +41,7 @@ on:
       kernel_toolchain:
         description: "Select the compilation toolchain"
         required: false
-        default: "gcc-15.3"
+        default: "gcc"
         type: choice
         options:
           - clang
